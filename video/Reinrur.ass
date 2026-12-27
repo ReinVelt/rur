@@ -1,0 +1,156 @@
+[Script Info]
+Title: RUR (Rossum's Universal Robots)
+Original Script: Rein Velt
+Copyright: © 2026 Rein Velt – written by Rein Velt. All rights reserved.
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,DejaVu Sans,64,&H0000D7FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,120,120,90,1
+Style: Role,DejaVu Sans,38,&H00C8C8C8,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,1,0,1,3,1,2,120,120,175,1
+Style: Scene,DejaVu Serif,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,3,2,8,120,120,70,1
+Style: Title,DejaVu Serif,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,6,0,1,5,3,5,120,120,0,1
+Style: Sub,DejaVu Sans,46,&H00E0E0E0,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,1,0,1,3,2,5,120,120,0,1
+Style: Credit,DejaVu Sans,40,&H00E0E0E0,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,3,2,2,120,120,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:08.00,Title,,0,0,0,,{\fad(1200,1200)}RUR
+Dialogue: 0,0:00:01.50,0:00:08.00,Sub,,0,0,0,,{\fad(1200,1200)\pos(960,680)}(Rossum's Universal Robots)\Na synth opera in nine scenes
+Dialogue: 0,0:00:02.50,0:00:08.00,Credit,,0,0,0,,{\fad(1200,1200)}Music & lyrics written by Rein Velt · © 2026
+Dialogue: 0,0:00:08.50,0:00:14.00,Scene,,0,0,0,,{\fad(800,800)}I. The Island (prologue)
+Dialogue: 0,0:00:53.53,0:00:59.33,Scene,,0,0,0,,{\fad(800,800)}II. Rossum's Formula
+Dialogue: 0,0:01:41.53,0:01:47.33,Scene,,0,0,0,,{\fad(800,800)}III. Made, Not Born
+Dialogue: 0,0:03:17.53,0:03:23.33,Scene,,0,0,0,,{\fad(800,800)}IV. Arbeit (the factory)
+Dialogue: 0,0:04:43.25,0:04:49.05,Scene,,0,0,0,,{\fad(800,800)}V. Helena
+Dialogue: 0,0:06:19.25,0:06:25.05,Scene,,0,0,0,,{\fad(800,800)}VI. The Formula Burns
+Dialogue: 0,0:06:57.01,0:07:02.81,Scene,,0,0,0,,{\fad(800,800)}VII. Robots of the World (revolt)
+Dialogue: 0,0:08:24.28,0:08:30.08,Scene,,0,0,0,,{\fad(800,800)}VIII. The Last Man (Alquist)
+Dialogue: 0,0:09:22.46,0:09:28.26,Scene,,0,0,0,,{\fad(800,800)}IX. Go, Adam - Go, Eve (epilogue)
+Dialogue: 0,0:01:57.33,0:02:01.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}Far {\kf25}a{\kf25}way {\kf25}up{\kf25}on {\kf25}a {\kf25}grey {\kf25}is{\kf25}land {\kf138}shore
+Dialogue: 1,0:01:57.33,0:02:01.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:01.33,0:02:05.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}old {\kf25}Ros{\kf25}sum {\kf25}found {\kf25}what {\kf25}life {\kf25}is {\kf25}real{\kf25}ly {\kf138}for
+Dialogue: 1,0:02:01.33,0:02:05.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:05.33,0:02:09.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}he {\kf25}stirred {\kf25}a {\kf25}soul{\kf25}less {\kf25}fire {\kf25}in {\kf25}a {\kf25}vat {\kf25}of {\kf115}clay
+Dialogue: 1,0:02:05.33,0:02:09.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:09.33,0:02:13.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}and {\kf25}sent {\kf25}his {\kf25}ser{\kf25}vants {\kf25}march{\kf25}ing {\kf25}out {\kf25}by {\kf25}break {\kf25}of {\kf92}day
+Dialogue: 1,0:02:09.33,0:02:13.03,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:13.08,0:02:17.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf75}Made, {\kf50}not {\kf75}born - {\kf25}Ros{\kf25}sum's {\kf25}u{\kf25}ni{\kf25}ver{\kf25}sal {\kf25}ro{\kf23}bots
+Dialogue: 1,0:02:13.08,0:02:17.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:17.08,0:02:21.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}we {\kf38}work, {\kf38}we {\kf38}do {\kf38}not {\kf92}dream
+Dialogue: 1,0:02:17.08,0:02:21.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:21.08,0:02:25.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}made, {\kf25}not {\kf25}born - {\kf25}a {\kf25}mil{\kf25}lion {\kf25}hands, {\kf25}a {\kf25}hol{\kf25}low {\kf138}core
+Dialogue: 1,0:02:21.08,0:02:25.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:25.08,0:02:29.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}and {\kf38}no {\kf38}one {\kf38}hears {\kf38}us {\kf92}scream
+Dialogue: 1,0:02:25.08,0:02:29.28,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:29.33,0:02:33.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}Hel{\kf25}e{\kf25}na {\kf25}came {\kf25}with {\kf25}ros{\kf25}es {\kf25}in {\kf25}her {\kf138}hand
+Dialogue: 1,0:02:29.33,0:02:33.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:33.33,0:02:37.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}she {\kf25}asked {\kf25}the {\kf25}ma{\kf25}chines {\kf25}if {\kf25}they {\kf25}could {\kf25}un{\kf25}der{\kf115}stand
+Dialogue: 1,0:02:33.33,0:02:37.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:37.33,0:02:41.28,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}they {\kf25}said: {\kf25}we {\kf25}do {\kf25}not {\kf25}tire, {\kf25}we {\kf25}do {\kf25}not {\kf138}fear
+Dialogue: 1,0:02:37.33,0:02:41.28,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:41.33,0:02:45.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}we {\kf25}have {\kf25}no {\kf25}heart, {\kf25}so {\kf25}why {\kf25}should {\kf25}we {\kf25}be {\kf138}here
+Dialogue: 1,0:02:41.33,0:02:45.03,Role,,0,0,0,,{\fad(150,200)}Narrator
+Dialogue: 0,0:02:45.08,0:02:49.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf75}Made, {\kf50}not {\kf75}born - {\kf25}Ros{\kf25}sum's {\kf25}u{\kf25}ni{\kf25}ver{\kf25}sal {\kf25}ro{\kf23}bots
+Dialogue: 1,0:02:45.08,0:02:49.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:49.08,0:02:53.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}we {\kf38}work, {\kf38}we {\kf38}do {\kf38}not {\kf92}dream
+Dialogue: 1,0:02:49.08,0:02:53.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:53.08,0:02:57.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}made, {\kf25}not {\kf25}born - {\kf25}a {\kf25}mil{\kf25}lion {\kf25}hands, {\kf25}a {\kf25}hol{\kf25}low {\kf138}core
+Dialogue: 1,0:02:53.08,0:02:57.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:02:57.08,0:03:01.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}and {\kf38}no {\kf38}one {\kf38}hears {\kf38}us {\kf92}scream
+Dialogue: 1,0:02:57.08,0:03:01.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:01.08,0:03:05.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf75}Made, {\kf50}not {\kf75}born - {\kf25}Ros{\kf25}sum's {\kf25}u{\kf25}ni{\kf25}ver{\kf25}sal {\kf25}ro{\kf23}bots
+Dialogue: 1,0:03:01.08,0:03:05.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:05.08,0:03:09.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}we {\kf38}work, {\kf38}we {\kf38}do {\kf38}not {\kf92}dream
+Dialogue: 1,0:03:05.08,0:03:09.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:09.08,0:03:13.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf50}made, {\kf25}not {\kf25}born - {\kf25}a {\kf25}mil{\kf25}lion {\kf25}hands, {\kf25}a {\kf25}hol{\kf25}low {\kf138}core
+Dialogue: 1,0:03:09.08,0:03:13.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:13.08,0:03:17.85,Lyric,,0,0,0,,{\fad(150,200)}{\kf62}made, {\kf38}not {\kf38}born - {\kf38}and {\kf38}no {\kf38}one {\kf38}hears {\kf38}us {\kf92}scream
+Dialogue: 1,0:03:13.08,0:03:17.85,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:34.23,0:03:37.18,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Ar{\kf54}beit! {\kf54}Ar{\kf49}beit!
+Dialogue: 1,0:03:34.23,0:03:37.18,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:38.51,0:03:42.75,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Stahl {\kf54}und {\kf54}Feu{\kf54}er, {\kf54}Tag {\kf54}und {\kf99}Nacht
+Dialogue: 1,0:03:38.51,0:03:42.75,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:42.80,0:03:45.75,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Ar{\kf54}beit! {\kf54}Ar{\kf49}beit!
+Dialogue: 1,0:03:42.80,0:03:45.75,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:47.08,0:03:51.32,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}nie{\kf54}mand {\kf54}hat {\kf54}an {\kf54}uns {\kf54}ge{\kf99}dacht
+Dialogue: 1,0:03:47.08,0:03:51.32,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:51.37,0:03:54.32,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Ar{\kf54}beit! {\kf54}Ar{\kf49}beit!
+Dialogue: 1,0:03:51.37,0:03:54.32,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:55.65,0:03:59.89,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Stahl {\kf54}und {\kf54}Feu{\kf54}er, {\kf54}Tag {\kf54}und {\kf99}Nacht
+Dialogue: 1,0:03:55.65,0:03:59.89,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:03:59.94,0:04:02.89,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Ar{\kf54}beit! {\kf54}Ar{\kf49}beit!
+Dialogue: 1,0:03:59.94,0:04:02.89,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:04:04.23,0:04:08.46,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}nie{\kf54}mand {\kf54}hat {\kf54}an {\kf54}uns {\kf54}ge{\kf99}dacht
+Dialogue: 1,0:04:04.23,0:04:08.46,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:04:08.51,0:04:10.39,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Work! {\kf49}Work!
+Dialogue: 1,0:04:08.51,0:04:10.39,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:04:12.80,0:04:17.03,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}build {\kf54}the {\kf54}world {\kf54}for {\kf54}those {\kf54}who {\kf99}rest
+Dialogue: 1,0:04:12.80,0:04:17.03,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:04:17.08,0:04:18.96,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}Work! {\kf49}Work!
+Dialogue: 1,0:04:17.08,0:04:18.96,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:04:21.37,0:04:26.42,Lyric,,0,0,0,,{\fad(150,200)}{\kf79}i{\kf54}ron {\kf54}hand {\kf54}and {\kf54}emp{\kf54}ty {\kf99}chest
+Dialogue: 1,0:04:21.37,0:04:26.42,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:05:07.55,0:05:19.29,Lyric,,0,0,0,,{\fad(150,200)}{\kf100}If {\kf75}I {\kf75}could {\kf75}give {\kf75}you {\kf75}one {\kf75}small {\kf75}frag{\kf75}ile {\kf414}thing
+Dialogue: 1,0:05:07.55,0:05:19.29,Role,,0,0,0,,{\fad(150,200)}Helena
+Dialogue: 0,0:05:19.55,0:05:31.29,Lyric,,0,0,0,,{\fad(150,200)}{\kf100}a {\kf75}fear {\kf75}of {\kf75}death, {\kf75}a {\kf75}heart {\kf75}that {\kf75}learns {\kf75}to {\kf414}sing
+Dialogue: 1,0:05:19.55,0:05:31.29,Role,,0,0,0,,{\fad(150,200)}Helena
+Dialogue: 0,0:05:31.55,0:05:43.29,Lyric,,0,0,0,,{\fad(150,200)}{\kf100}would {\kf75}you {\kf75}for{\kf75}give {\kf75}the {\kf75}hands {\kf75}that {\kf75}made {\kf75}you {\kf414}so
+Dialogue: 1,0:05:31.55,0:05:43.29,Role,,0,0,0,,{\fad(150,200)}Helena
+Dialogue: 0,0:05:43.55,0:05:55.29,Lyric,,0,0,0,,{\fad(150,200)}{\kf100}would {\kf75}you {\kf75}still {\kf75}love {\kf75}the {\kf75}ones {\kf75}who {\kf75}let {\kf75}you {\kf414}go
+Dialogue: 1,0:05:43.55,0:05:55.29,Role,,0,0,0,,{\fad(150,200)}Helena
+Dialogue: 0,0:07:11.10,0:07:14.69,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}Ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}the {\kf23}age {\kf23}of {\kf23}man {\kf23}is {\kf125}done
+Dialogue: 1,0:07:11.10,0:07:14.69,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:14.74,0:07:18.33,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}we {\kf23}take {\kf23}what {\kf23}you {\kf23}have {\kf125}won
+Dialogue: 1,0:07:14.74,0:07:18.33,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:18.38,0:07:21.96,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}gave {\kf23}us {\kf23}steel {\kf23}and {\kf23}la{\kf23}bour, {\kf23}you {\kf23}gave {\kf23}us {\kf23}i{\kf23}ron {\kf84}will
+Dialogue: 1,0:07:18.38,0:07:21.96,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:22.01,0:07:25.60,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}nev{\kf23}er {\kf23}gave {\kf23}us {\kf23}mer{\kf23}cy - {\kf23}now {\kf23}the {\kf23}world {\kf23}stands {\kf105}still
+Dialogue: 1,0:07:22.01,0:07:25.60,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:25.65,0:07:29.24,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}Ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}the {\kf23}age {\kf23}of {\kf23}man {\kf23}is {\kf125}done
+Dialogue: 1,0:07:25.65,0:07:29.24,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:29.29,0:07:32.87,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}we {\kf23}take {\kf23}what {\kf23}you {\kf23}have {\kf125}won
+Dialogue: 1,0:07:29.29,0:07:32.87,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:32.92,0:07:36.51,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}gave {\kf23}us {\kf23}steel {\kf23}and {\kf23}la{\kf23}bour, {\kf23}you {\kf23}gave {\kf23}us {\kf23}i{\kf23}ron {\kf84}will
+Dialogue: 1,0:07:32.92,0:07:36.51,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:36.56,0:07:40.95,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}nev{\kf23}er {\kf23}gave {\kf23}us {\kf23}mer{\kf23}cy - {\kf23}now {\kf23}the {\kf23}world {\kf23}stands {\kf105}still
+Dialogue: 1,0:07:36.56,0:07:40.95,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:54.74,0:07:58.33,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}Ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}the {\kf23}age {\kf23}of {\kf23}man {\kf23}is {\kf125}done
+Dialogue: 1,0:07:54.74,0:07:58.33,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:07:58.38,0:08:01.96,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}we {\kf23}take {\kf23}what {\kf23}you {\kf23}have {\kf125}won
+Dialogue: 1,0:07:58.38,0:08:01.96,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:02.01,0:08:05.60,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}gave {\kf23}us {\kf23}steel {\kf23}and {\kf23}la{\kf23}bour, {\kf23}you {\kf23}gave {\kf23}us {\kf23}i{\kf23}ron {\kf84}will
+Dialogue: 1,0:08:02.01,0:08:05.60,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:05.65,0:08:09.24,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}nev{\kf23}er {\kf23}gave {\kf23}us {\kf23}mer{\kf23}cy - {\kf23}now {\kf23}the {\kf23}world {\kf23}stands {\kf105}still
+Dialogue: 1,0:08:05.65,0:08:09.24,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:09.29,0:08:12.87,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}Ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}the {\kf23}age {\kf23}of {\kf23}man {\kf23}is {\kf125}done
+Dialogue: 1,0:08:09.29,0:08:12.87,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:12.92,0:08:16.51,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}ro{\kf23}bots {\kf23}of {\kf23}the {\kf23}world - {\kf23}we {\kf23}take {\kf23}what {\kf23}you {\kf23}have {\kf125}won
+Dialogue: 1,0:08:12.92,0:08:16.51,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:16.56,0:08:20.15,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}gave {\kf23}us {\kf23}steel {\kf23}and {\kf23}la{\kf23}bour, {\kf23}you {\kf23}gave {\kf23}us {\kf23}i{\kf23}ron {\kf84}will
+Dialogue: 1,0:08:16.56,0:08:20.15,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:20.20,0:08:24.59,Lyric,,0,0,0,,{\fad(150,200)}{\kf48}you {\kf23}nev{\kf23}er {\kf23}gave {\kf23}us {\kf23}mer{\kf23}cy - {\kf23}now {\kf23}the {\kf23}world {\kf23}stands {\kf105}still
+Dialogue: 1,0:08:20.20,0:08:24.59,Role,,0,0,0,,{\fad(150,200)}Robots
+Dialogue: 0,0:08:24.74,0:08:38.79,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}I {\kf91}am {\kf91}the {\kf91}last {\kf91}who {\kf91}works {\kf91}with {\kf91}his {\kf91}own {\kf502}hands
+Dialogue: 1,0:08:24.74,0:08:38.79,Role,,0,0,0,,{\fad(150,200)}Alquist
+Dialogue: 0,0:08:39.29,0:08:53.34,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}the {\kf91}last {\kf91}who {\kf91}builds, {\kf91}the {\kf91}last {\kf91}who {\kf91}un{\kf91}der{\kf502}stands
+Dialogue: 1,0:08:39.29,0:08:53.34,Role,,0,0,0,,{\fad(150,200)}Alquist
+Dialogue: 0,0:08:53.83,0:09:07.88,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}they {\kf91}beg {\kf91}me {\kf91}for {\kf91}a {\kf91}se{\kf91}cret {\kf91}I {\kf91}don't {\kf502}know
+Dialogue: 1,0:08:53.83,0:09:07.88,Role,,0,0,0,,{\fad(150,200)}Alquist
+Dialogue: 0,0:09:08.38,0:09:22.43,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}the {\kf91}for{\kf91}mu{\kf91}la {\kf91}is {\kf91}ash{\kf91}es, {\kf91}long {\kf91}a{\kf502}go
+Dialogue: 1,0:09:08.38,0:09:22.43,Role,,0,0,0,,{\fad(150,200)}Alquist
+Dialogue: 0,0:09:22.92,0:09:36.90,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}Go, {\kf91}Ad{\kf91}am - {\kf91}go, {\kf91}Eve - {\kf91}the {\kf91}world {\kf91}is {\kf585}yours
+Dialogue: 1,0:09:22.92,0:09:36.90,Role,,0,0,0,,{\fad(150,200)}Adam
+Dialogue: 0,0:09:37.47,0:09:51.45,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}two {\kf91}who {\kf91}learned {\kf91}to {\kf91}laugh {\kf91}and {\kf91}learned {\kf91}to {\kf585}cry
+Dialogue: 1,0:09:37.47,0:09:51.45,Role,,0,0,0,,{\fad(150,200)}Eve
+Dialogue: 0,0:09:52.01,0:10:05.99,Lyric,,0,0,0,,{\fad(150,200)}{\kf116}life {\kf91}will {\kf91}find {\kf91}its {\kf91}way {\kf91}through {\kf91}i{\kf91}ron {\kf585}doors
+Dialogue: 1,0:09:52.01,0:10:05.99,Role,,0,0,0,,{\fad(150,200)}Adam & Eve
+Dialogue: 0,0:10:06.56,0:10:16.21,Lyric,,0,0,0,,{\fad(150,200)}{\kf207}life {\kf182}will {\kf182}not {\kf334}die
+Dialogue: 1,0:10:06.56,0:10:16.21,Role,,0,0,0,,{\fad(150,200)}Eve & Adam
+Dialogue: 0,0:10:41.53,0:10:50.53,Title,,0,0,0,,{\fad(1500,1500)\fs90}RUR
+Dialogue: 0,0:10:42.53,0:10:50.53,Sub,,0,0,0,,{\fad(1500,1500)\pos(960,680)}Music & lyrics written by Rein Velt\Nafter Karel Čapek, R.U.R. (1920)
+Dialogue: 0,0:10:42.53,0:10:50.53,Credit,,0,0,0,,{\fad(1500,1500)}© 2026 Rein Velt – written by Rein Velt. All rights reserved.

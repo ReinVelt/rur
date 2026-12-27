@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+video/*_preview.mp4
+audio/test_*.wav

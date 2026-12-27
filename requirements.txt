@@ -1,0 +1,9 @@
+# Reinrur – Python-pakketten (Python 3.12+)
+mido>=1.3            # MIDI lezen/schrijven (compose, render)
+numpy
+scipy
+soundfile            # WAV lezen/schrijven
+pyworld              # WORLD-vocoder: spraak → zang
+setuptools<81        # pyworld gebruikt nog pkg_resources
+piper-tts            # neurale tekst-naar-spraak (stemmen in voices/)
+music21              # MusicXML-partituur
